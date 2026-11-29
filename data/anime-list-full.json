@@ -36858,6 +36858,7 @@
   "animenewsnetwork_id" : 4671,
   "anime-planet_id" : "cluster-edge",
   "anisearch_id" : 3034,
+  "imdb_id" : [ "tt0791204" ],
   "kitsu_id" : 50,
   "livechart_id" : 6279,
   "mal_id" : 69,
@@ -191066,6 +191067,13 @@
   "simkl_id" : 1579945,
   "themoviedb_id" : {
     "movie" : [ 812225 ]
+  },
+  "tvdb_id" : 331753,
+  "season" : {
+    "tvdb" : 0
+  },
+  "episode_offset" : {
+    "tvdb" : 25
   }
 }, {
   "type" : "TV",
@@ -202059,7 +202067,7 @@
   "themoviedb_id" : {
     "tv" : 232865
   },
-  "tvdb_id" : 444823,
+  "tvdb_id" : 458472,
   "season" : {
     "tvdb" : 2,
     "tmdb" : 1
@@ -230015,6 +230023,7 @@
   "animenewsnetwork_id" : 38035,
   "anime-planet_id" : "now-that-we-draw",
   "anisearch_id" : 21021,
+  "imdb_id" : [ "tt48278179" ],
   "kitsu_id" : 50356,
   "livechart_id" : 13399,
   "mal_id" : 62989,
@@ -230299,7 +230308,11 @@
   "type" : "TV",
   "anidb_id" : 19760,
   "animecountdown_id" : 2960894,
+  "imdb_id" : [ "tt48883549" ],
   "simkl_id" : 2960894,
+  "themoviedb_id" : {
+    "tv" : 340401
+  },
   "tvdb_id" : 471495,
   "season" : {
     "tvdb" : 1
@@ -232867,6 +232880,7 @@
   "anilist_id" : 213052,
   "animenewsnetwork_id" : 39890,
   "anisearch_id" : 21730,
+  "imdb_id" : [ "tt48272557" ],
   "kitsu_id" : 50754,
   "livechart_id" : 13662,
   "mal_id" : 64374,
