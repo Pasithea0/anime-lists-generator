@@ -213003,17 +213003,6 @@
     "tmdb" : 1
   }
 }, {
-  "anidb_id" : 18239,
-  "imdb_id" : [ "tt0480489" ],
-  "themoviedb_id" : {
-    "tv" : 42671
-  },
-  "tvdb_id" : 75941,
-  "season" : {
-    "tvdb" : 0,
-    "tmdb" : 0
-  }
-}, {
   "type" : "SPECIAL",
   "anidb_id" : 18241,
   "anilist_id" : 170110,
@@ -229047,6 +229036,7 @@
   "animecountdown_id" : 2892684,
   "anime-planet_id" : "kindergarten-wars",
   "anisearch_id" : 20960,
+  "imdb_id" : [ "tt42656759" ],
   "kitsu_id" : 50220,
   "livechart_id" : 13351,
   "mal_id" : 62613,
@@ -233353,6 +233343,58 @@
   "season" : {
     "tvdb" : 5,
     "tmdb" : 3
+  }
+}, {
+  "anidb_id" : 20417,
+  "imdb_id" : [ "tt36290385" ],
+  "themoviedb_id" : {
+    "tv" : 287028
+  },
+  "tvdb_id" : 461714,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
+  "anidb_id" : 20480,
+  "themoviedb_id" : {
+    "tv" : 338827
+  },
+  "tvdb_id" : 483938,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 20495,
+  "themoviedb_id" : {
+    "tv" : 339051
+  },
+  "tvdb_id" : 484002,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 20515,
+  "themoviedb_id" : {
+    "tv" : 341023
+  },
+  "tvdb_id" : 484794,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 20568,
+  "imdb_id" : [ "tt52446937" ],
+  "themoviedb_id" : {
+    "tv" : 343645
+  },
+  "tvdb_id" : 485696,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
   }
 }, {
   "type" : "SPECIAL",
